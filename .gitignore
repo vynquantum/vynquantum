@@ -137,3 +137,34 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Environment & Secrets ---
+# Keep your API keys and Google Sheet credentials private
+.env
+*.env
+credentials.json
+token.json
+
+# --- Node / Build Folders ---
+# Even if you aren't using them now, these are good to have
+node_modules/
+dist/
+build/
+.cache/
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# --- Temp Files ---
+*.tmp
+*.temp
